@@ -1,0 +1,52 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Automated Deployment Demo";
+}
+
+<div class="hero-section">
+    <div class="container">
+        <div class="glass-card">
+            <div class="badge-deployed">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0zm-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
+                </svg>
+                CI/CD Pipeline Active
+            </div>
+            <h1>SmarterASP Deployment</h1>
+            <p class="lead text-muted mb-5">
+                This application is automatically deployed using GitHub Actions upon every push to the main branch. 
+                Experience seamless integration and delivery.
+            </p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#pipeline" class="btn btn-primary">View Pipeline Info</a>
+                <a href="https://github.com" class="btn btn-outline-light px-4" style="border-radius: 12px;">GitHub Repo</a>
+            </div>
+        </div>
+
+        <div id="pipeline" class="mt-5 pt-5 text-start">
+            <h2 class="mb-4">Pipeline Architecture</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="p-4 border border-secondary rounded-4 bg-dark">
+                        <div class="text-primary mb-3">01. Build</div>
+                        <p class="small text-muted">Compiles the ASP.NET Core solution and restores NuGet dependencies.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border border-secondary rounded-4 bg-dark">
+                        <div class="text-primary mb-3">02. Test</div>
+                        <p class="small text-muted">Executes xUnit test projects to ensure code quality before deployment.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="p-4 border border-secondary rounded-4 bg-dark">
+                        <div class="text-primary mb-3">03. Deploy</div>
+                        <p class="small text-muted">Publishes the artifacts and uploads to SmarterASP via FTPS.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+

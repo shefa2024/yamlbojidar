@@ -1,0 +1,8 @@
+c:\Users\kubrat\OneDrive\Desktop\bojkata\SmarterDeployApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+c:\Users\kubrat\OneDrive\Desktop\bojkata\SmarterDeployApp\obj\Debug\net8.0\SmarterDeployApp.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\kubrat\OneDrive\Desktop\bojkata\SmarterDeployApp\obj\Debug\net8.0\SmarterDeployApp.AssemblyInfoInputs.cache
+c:\Users\kubrat\OneDrive\Desktop\bojkata\SmarterDeployApp\obj\Debug\net8.0\SmarterDeployApp.AssemblyInfo.cs
+c:\Users\kubrat\OneDrive\Desktop\bojkata\SmarterDeployApp\obj\Debug\net8.0\SmarterDeployApp.csproj.CoreCompileInputs.cache
+c:\Users\kubrat\OneDrive\Desktop\bojkata\SmarterDeployApp\obj\Debug\net8.0\SmarterDeployApp.MvcApplicationPartsAssemblyInfo.cache
+c:\Users\kubrat\OneDrive\Desktop\bojkata\SmarterDeployApp\obj\Debug\net8.0\SmarterDeployApp.RazorAssemblyInfo.cache
+c:\Users\kubrat\OneDrive\Desktop\bojkata\SmarterDeployApp\obj\Debug\net8.0\SmarterDeployApp.RazorAssemblyInfo.cs
